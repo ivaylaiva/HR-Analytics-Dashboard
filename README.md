@@ -69,6 +69,9 @@ The workbook connects to an Excel file with a single worksheet named `HR data`. 
 
 The dashboard uses these fields to examine workforce composition and attrition patterns.
 
+## Dashboard Preview
+
+![HR Analytics Dashboard](HR%20ANALYTICS%20DASHBOARD.png)
 
 
 
